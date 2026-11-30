@@ -1,0 +1,15 @@
+# Versions recorded in the reported run (Google Colab, CUDA 13.0 build of torch).
+numpy==2.4.6
+pandas==2.2.3
+torch==2.14.1
+yfinance==1.8.0
+statsmodels==0.15.0
+arch==9.0.0
+lightgbm==4.7.0
+scikit-learn==1.6.1
+chronos-forecasting==2.3.2
+timesfm[torch]==3.0.2
+# Not recorded in the reported run; pinned to the versions used for testing.
+scipy==1.18.1
+matplotlib==3.11.2
+Jinja2==3.1.6
